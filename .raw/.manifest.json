@@ -1,0 +1,46 @@
+{
+  "sources": {
+    ".raw/mvp-service-matching-architecture-2026-06-13.md": {
+      "ingested_at": "2026-06-13",
+      "pages_created": [
+        "wiki/sources/mvp-service-matching-architecture.md",
+        "wiki/entities/Service-Matching MVP Platform.md",
+        "wiki/concepts/Provider Capability Provisioning.md",
+        "wiki/concepts/Agent-Mediated Service Matching.md",
+        "wiki/concepts/Booking and Fulfillment Flow.md",
+        "wiki/concepts/Agentic Commerce.md",
+        "wiki/overview.md",
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ],
+      "pages_updated": [
+        "contexts/geo_aeo_research/geo_saas_blueprint.md",
+        "contexts/geo_aeo_research/README.md",
+        "Wiki Map.md"
+      ]
+    },
+    ".raw/geo-aeo-product-research-2026-06-13.md": {
+      "ingested_at": "2026-06-13",
+      "pages_created": [
+        "wiki/sources/geo-aeo-product-research.md",
+        "wiki/entities/GEO AEO SaaS Platform.md",
+        "wiki/concepts/SEO vs AEO vs GEO.md",
+        "wiki/concepts/Citation Selection and Absorption.md",
+        "wiki/concepts/SME vs Enterprise GEO Segmentation.md",
+        "wiki/concepts/GEO-SFE Structural Feature Engineering.md",
+        "wiki/concepts/AgenticGEO and MAGEO.md",
+        "wiki/concepts/Machine-Readability for AI (llms.txt).md",
+        "wiki/concepts/Bot Governance and Crawler Analytics.md",
+        "wiki/concepts/Vietnam GEO Localization and Code-Switching.md",
+        "wiki/concepts/GEO SaaS Blueprint (4-Module Architecture).md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/overview.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    }
+  }
+}

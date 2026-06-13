@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "bb3614be2c22fb74",
+    "type": "split",
+    "children": [
+      {
+        "id": "0fafac65f87d0ad7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4c810d5459d6c4bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/sources/mvp-service-matching-architecture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mvp-service-matching-architecture"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ee61ab1a0a632b03",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d2d58c0252f8d36",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64ff8e8bbace0fdc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "132d156f43962944",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f6de69dbfee71c7e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "32126611d3663d00",
+    "type": "split",
+    "children": [
+      {
+        "id": "190efea7b6a80ddf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "688d44cae3c7789b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/sources/mvp-service-matching-architecture.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for mvp-service-matching-architecture"
+            }
+          },
+          {
+            "id": "8a573387bebe4636",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/sources/mvp-service-matching-architecture.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from mvp-service-matching-architecture"
+            }
+          },
+          {
+            "id": "a868473d802a7c77",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "66f1c27b89885c9d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5561d49c35e6e4f0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/sources/mvp-service-matching-architecture.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of mvp-service-matching-architecture"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4c810d5459d6c4bd",
+  "lastOpenFiles": [
+    "Searchify/react/node_modules/@base-ui/react/dialog/viewport/DialogViewportDataAttributes.js",
+    "Searchify/react/node_modules/@base-ui/react/dialog/viewport/DialogViewportDataAttributes.d.ts",
+    "Searchify/react/node_modules/@base-ui/react/dialog/viewport/DialogViewport.js",
+    "Searchify/react/node_modules/@base-ui/react/dialog/viewport/DialogViewport.d.ts",
+    "Searchify/react/node_modules/@base-ui/react/dialog/trigger/DialogTriggerDataAttributes.js",
+    "Searchify/react/node_modules/@base-ui/react/dialog/trigger/DialogTriggerDataAttributes.d.ts",
+    "Searchify/react/node_modules/@base-ui/react/dialog/trigger/DialogTrigger.js",
+    "Searchify/react/node_modules/@base-ui/react/dialog/trigger/DialogTrigger.d.ts",
+    "Searchify/react/node_modules/@base-ui/react/dialog/title/DialogTitle.js",
+    "Searchify/react/node_modules/@base-ui/react/dialog/title/DialogTitle.d.ts",
+    "Searchify/react/node_modules/@base-ui/react/dialog/store/DialogStore.js",
+    "Searchify/react/node_modules/class-variance-authority/README.md",
+    "Searchify/react/node_modules/@tailwindcss/node/README.md",
+    "Searchify/react/node_modules/@fontsource/fraunces/README.md",
+    "Searchify/react/node_modules/@fontsource/fraunces/CHANGELOG.md",
+    "Searchify/react/node_modules/@tanstack/react-query/build/codemods/src/v5/keep-previous-data/README.md",
+    "Searchify/nestjs/node_modules/body-parser/README.md",
+    "Searchify/nestjs/node_modules/http-errors/README.md",
+    "Searchify/nestjs/node_modules/http-errors/HISTORY.md",
+    "Searchify/nestjs/node_modules/range-parser/README.md",
+    "Searchify/nestjs/node_modules/range-parser/HISTORY.md",
+    "Searchify/nestjs/node_modules/punycode/README.md",
+    "node_modules/supabase/README.md",
+    "Searchify/nestjs/node_modules/openai/src/internal/qs/README.md",
+    "Searchify/nestjs/node_modules/openai/src/internal/qs/LICENSE.md",
+    "Searchify/nestjs/node_modules/openai/src/internal/README.md",
+    "Searchify/nestjs/node_modules/openai/src/core/README.md",
+    "Searchify/nestjs/node_modules/openai/src/_vendor/zod-to-json-schema/README.md",
+    "Searchify/nestjs/node_modules/openai/src/_vendor/partial-json-parser/README.md",
+    "Searchify/nestjs/node_modules/openai/CHANGELOG.md",
+    "Searchify/nestjs/node_modules/openai/src/resources/webhooks/api.md",
+    "Searchify/nestjs/node_modules/openai/src/resources/responses/api.md",
+    "Searchify/nestjs/node_modules/openai/src/resources/realtime/api.md",
+    "Searchify/nestjs/node_modules/openai/src/resources/conversations/api.md",
+    "Searchify/nestjs/node_modules/@supabase/realtime-js/migrations/README.md",
+    "Searchify/nestjs/node_modules/@nestjs/config/README.md",
+    "Searchify/react/dist/assets/vite-BF8QNONU.svg",
+    "Searchify/react/dist/assets/react-CHdo91hT.svg",
+    "Searchify/react/dist/assets/hero-CLDdwZDr.png",
+    "Searchify/react/dist/icons.svg",
+    "Searchify/react/dist/favicon.svg",
+    "Searchify/nestjs/node_modules/istanbul-reports/lib/html/assets/favicon.png",
+    "Searchify/nestjs/node_modules/tsconfig-paths-webpack-plugin/coverage/lcov-report/sort-arrow-sprite.png",
+    "Searchify/nestjs/node_modules/tsconfig-paths-webpack-plugin/coverage/lcov-report/favicon.png",
+    "Searchify/react/src/assets/vite.svg",
+    "Searchify/react/src/assets/react.svg"
+  ]
+}
